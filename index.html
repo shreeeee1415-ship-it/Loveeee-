@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+  }
+
+  .center {
+    text-align: center;
+  }
+</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAPPY BIRTHDAY & VALENTINE'S DAY</title>
+
+  <!-- Romantic Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: white;
+      font-family: 'Dancing Script', cursive;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 2.5em;
+      color: white;
+      margin: 20px 0;
+    }
+
+    p {
+      font-size: 1.3em;
+      margin: 15px 0;
+      color:#ffb6c1;
+    }
+
+    img {
+      max-width: 90%;
+      border-radius: 15px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      padding: 10px 20px;
+      font-size: 1.2em;
+      cursor: pointer;
+      border-radius: 10px;
+      border: none;
+      background:pink;
+      color: pink;
+      margin-top: 20px;
+    }
+  </style>
+</head<body><div class="center">
+  <div id="slide1" class="slide">
+    <h1>To my Vedant ⁠♡</h1>
+    <p style="font-style:italic; color:pink#ff8fa3;">Every Batman needs his Catwoman 🐈‍⬛🖤✨</p>
+    <div style="margin:16px 0;">
+      <!-- First slide image -->
+      <img src="firstslide.jpg" alt="Love" style="width:260px; border-radius:14px; box-shadow:0 8px 24px rgba(0,0,0,0.6);">
+    </div>
+    <button onclick="showSlide2()">Click here 💌</button>
+  </div>  <!-- Slide 2 -->  <div id="slide2" class="slide" style="display:none;">
+    <h2>Happy Birthday & Happy Valentine’s Day 💗🍾</h2>
+    <p class="message">
+      Happy Birthday and Happy Valentine’s Day to the person who made me feel so special ✨, 
+      who has stayed with me through so many ups and downs 🤍. 
+      I love you selflessly and can never stop loving you ❤️. 
+      You are the most precious gift that 2024 gave me 🎁, and I want you forever ♾️.
+      <br><br>
+      Tu mazya sathi khup important aahes 🥺❤️. 
+      Mi mazi life tuzya bina imagine pan nahi karu shakat yaar 🫶. 
+      Kitti doubt ghet asli tari, I trust you, babe 🥹✨.
+      <br><br>
+      Babe's, I love you and I never want to lose you ❤️.
+    </p>
+    <button onclick="showSlide3()">Continue ➡️</button>
+  </div>  <!-- Slide 3 -->  <div id="slide3" class="slide" style="display:none;">
+    <h2>Us 🤍</h2>
+    <!-- Replace ourphoto.jpg with your image name -->
+    <img src="ourphoto.jpg" alt="Our Photo" style="width:250px; border-radius:12px;">
+    <p style="margin-top:20px; font-size:18px; color:#ff8fa3;">— Dhanshree ❤</p>
+  </div>  <script>
+    function showSlide2() {
+      document.getElementById('slide1').style.display = 'none';
+      document.getElementById('slide2').style.display = 'block';
+    }
+    function showSlide3() {
+      document.getElementById('slide2').style.display = 'none';
+      document.getElementById('slide3').style.display = 'block';
+    }
+  </script></div></body>
+</html>
